@@ -1,0 +1,38 @@
+{"_id":"skill-openai-api","_type":"skill","name":"OpenAI API","category":"ai-ml","proficiency":"expert","percentage":96,"color":"#8B5CF6"}
+{"_id":"skill-tensorflow","_type":"skill","name":"TensorFlow","category":"ai-ml","proficiency":"advanced","percentage":82,"color":"#F97316"}
+
+{"_id":"skill-graphql","_type":"skill","name":"GraphQL","category":"backend","proficiency":"advanced","percentage":83,"color":"#EC4899"}
+{"_id":"skill-nodejs","_type":"skill","name":"Node.js","category":"backend","proficiency":"expert","percentage":94,"color":"#22C55E"}
+{"_id":"skill-javascript-backend","_type":"skill","name":"JavaScript","category":"backend","proficiency":"expert","percentage":87,"color":"#FACC15"}
+{"_id":"skill-rest-api-design","_type":"skill","name":"REST API Design","category":"backend","proficiency":"expert","percentage":91,"color":"#38BDF8"}
+{"_id":"skill-websockets","_type":"skill","name":"WebSockets","category":"backend","proficiency":"advanced","percentage":78,"color":"#F97316"}
+
+{"_id":"skill-aws","_type":"skill","name":"AWS","category":"cloud","proficiency":"expert","percentage":88,"color":"#F97316"}
+{"_id":"skill-firebase","_type":"skill","name":"Firebase","category":"cloud","proficiency":"advanced","percentage":82,"color":"#FACC15"}
+{"_id":"skill-gcp","_type":"skill","name":"Google Cloud Platform","category":"cloud","proficiency":"advanced","percentage":73,"color":"#3B82F6"}
+
+{"_id":"skill-elasticsearch","_type":"skill","name":"Elasticsearch","category":"database","proficiency":"advanced","percentage":68,"color":"#22C55E"}
+{"_id":"skill-mongodb","_type":"skill","name":"MongoDB","category":"database","proficiency":"expert","percentage":85,"color":"#16A34A"}
+{"_id":"skill-postgresql","_type":"skill","name":"PostgreSQL","category":"database","proficiency":"expert","percentage":89,"color":"#0EA5E9"}
+{"_id":"skill-redis","_type":"skill","name":"Redis","category":"database","proficiency":"advanced","percentage":80,"color":"#EF4444"}
+{"_id":"skill-postgres","_type":"skill","name":"Postgres","category":"database","proficiency":"expert","percentage":90,"color":"#6366F1"}
+
+{"_id":"skill-figma","_type":"skill","name":"Figma","category":"design","proficiency":"advanced","percentage":70,"color":"#A855F7"}
+{"_id":"skill-responsive-design","_type":"skill","name":"Responsive Design","category":"design","proficiency":"expert","percentage":93,"color":"#22C55E"}
+
+{"_id":"skill-docker","_type":"skill","name":"Docker","category":"devops","proficiency":"expert","percentage":90,"color":"#0EA5E9"}
+{"_id":"skill-github-actions","_type":"skill","name":"GitHub Actions","category":"devops","proficiency":"expert","percentage":85,"color":"#3B82F6"}
+{"_id":"skill-jenkins","_type":"skill","name":"Jenkins","category":"devops","proficiency":"advanced","percentage":78,"color":"#F97316"}
+{"_id":"skill-kubernetes","_type":"skill","name":"Kubernetes","category":"devops","proficiency":"advanced","percentage":72,"color":"#6366F1"}
+{"_id":"skill-terraform","_type":"skill","name":"Terraform","category":"devops","proficiency":"advanced","percentage":70,"color":"#22C55E"}
+
+{"_id":"skill-web-accessibility","_type":"skill","name":"Web Accessibility","category":"frontend","proficiency":"expert","percentage":85,"color":"#000000"}
+{"_id":"skill-angular","_type":"skill","name":"Angular","category":"frontend","proficiency":"advanced","percentage":70,"color":"#F97316"}
+{"_id":"skill-nextjs","_type":"skill","name":"Next.js","category":"frontend","proficiency":"expert","percentage":92,"color":"#111827"}
+{"_id":"skill-react","_type":"skill","name":"React","category":"frontend","proficiency":"expert","percentage":95,"color":"#61DAFB"}
+{"_id":"skill-tailwind-css","_type":"skill","name":"Tailwind CSS","category":"frontend","proficiency":"expert","percentage":95,"color":"#06B6D4"}
+{"_id":"skill-typescript","_type":"skill","name":"TypeScript","category":"frontend","proficiency":"expert","percentage":93,"color":"#3B82F6"}
+{"_id":"skill-vuejs","_type":"skill","name":"Vue.js","category":"frontend","proficiency":"advanced","percentage":75,"color":"#22C55E"}
+
+{"_id":"skill-flutter","_type":"skill","name":"Flutter","category":"mobile","proficiency":"advanced","percentage":65,"color":"#0EA5E9"}
+{"_id":"skill-react-native","_type":"skill","name":"React Native","category":"mobile","proficiency":"advanced","percentage":80,"color":"#22C55E"}
